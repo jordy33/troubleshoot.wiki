@@ -32,7 +32,11 @@ python3 mqtt.py
 11. Conectar al hub el cable al internet
 12. Ir a jdvr.dwim.mx:15672 Revisar que este el imei dado de alta y si no crearlo y ponerle permisos
 13. Ir a JDVR y buscar el imei, si no existe avisarle a Cristal para que lo de de alta o uno mismo
-14. Ver que aparezca el imei en la lista de dispositivos
+14. Ver que aparezca el imei en la lista de dispositivos si no aparece dar
+```
+sudo supervisorctl restart all
+```
+Esperar 40 segundos
 15. Darle Click en el video y esperar que salga la imagen. Si no sale la imagen, cambiar la camara
 16. Si sale la imagen, desconectar la raspberry
 17. Desconectar de la raspberry el cable utp del hub y la camara del hob
