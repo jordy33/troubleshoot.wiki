@@ -56,6 +56,8 @@ ls /dev/cd*
 ```
 
 Si no aparece el dispositivo cambiar el cable USB
+
+
 28. Si se soluciono lo anterior. Reiniciar la raspberry
 29. Dar ping de nuevo a yahoo.com.mx si funciona ir al paso 6
 30. Remplazar la SIM por otra.
