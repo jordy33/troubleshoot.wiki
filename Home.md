@@ -5,7 +5,14 @@
 1. Conectar al hub la raspberry pi y la camara . 
 2. Desconectar del hub el cable que viene del internet
 3. Prender el equipo y poner el cronometro a 40 segundos
-4. Dar ssh pi@10.0.0.1   password : admin2020
+4. Dar 
+```
+ssh pi@10.0.0.1
+```   
+password : 
+```
+admin2020
+```
 5. Checar el internet
 ```
 ping yahoo.com.mx
