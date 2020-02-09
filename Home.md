@@ -31,24 +31,37 @@ python3 mqtt.py
 10. Copiar el IMEI
 11. Conectar al hub el cable al internet
 12. Ir a jdvr.dwim.mx:15672 Revisar que este el imei dado de alta y si no crearlo y ponerle permisos
+
 13. Ir a JDVR y buscar el imei, si no existe avisarle a Cristal para que lo de de alta o uno mismo
+
 14. Ver que aparezca el imei en la lista de dispositivos si no aparece dar
 ```
 sudo supervisorctl restart all
 ```
 Esperar 40 segundos
+
 15. Darle Click en el video y esperar que salga la imagen. Si no sale la imagen, cambiar la camara
+
 16. Si sale la imagen, desconectar la raspberry
+
 17. Desconectar de la raspberry el cable utp del hub y la camara del hob
+
 18. Poner un cable cruzado entre la raspberry y la camara
+
 19. Prender la raspberry y ver la imagen.
+
 20. Cerrar la raspberry y ver que reporte en rabbit. Si no abrir y checar cables 
+
 21. Ir a ms03.trackermexico.com.mx y ver que reporte
+
 22. Probar el boton de panico
+
 23. Entregar a Cristal
 
 24. Checar que el led de Power este prendido. Si no cambiar el cable USB. 
+
 25. Checar que prenda el led NET si no prende cambiar el puente del sombrero PWR y GND
+
 26.  Dar
 ```
 ls /dev/cd*
@@ -60,8 +73,11 @@ ls /dev/cd*
 ```
 
 Si no aparece el dispositivo cambiar el cable USB y Reiniciar la raspberry
+
 29. Dar ping de nuevo a yahoo.com.mx si funciona ir al paso 6
+
 30. Si no da ping Remplazar la SIM por otra.Sacar foto de sombrero con sim y mandarla a Cristal
+
 31. Reiniciar la raspberry. o reiniciar la maquina con el siguiente comando
 ```
 sudo supervisorctl restart all
