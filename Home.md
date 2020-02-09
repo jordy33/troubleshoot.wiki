@@ -49,7 +49,13 @@ python3 mqtt.py
 ```
 ls /dev/cd*
 ```
-27. Si no aparece el dispositivo cambiar el cable USB
+27. Debe de aparecer
+
+```
+/dev/cdc-wdm0
+```
+
+Si no aparece el dispositivo cambiar el cable USB
 28. Si se soluciono lo anterior. Reiniciar la raspberry
 29. Dar ping de nuevo a yahoo.com.mx si funciona ir al paso 6
 30. Remplazar la SIM por otra.
