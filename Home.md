@@ -35,4 +35,5 @@ source venv/bin/activate
 23. Entregar a Cristal
 
 
-24.  
+24.  Dar
+```ls /dev/cd*```
