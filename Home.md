@@ -11,14 +11,16 @@
 ping yahoo.com.mx
 ```
 6. Si no contesta bien ir a paso 24
-7. Dar 
-```cd gnss```
+7. Sacar el IMEI mediante MQTT
 8. Activar el ambiente
 ```
+cd gnss
 source venv/bin/activate
 ```
 9. Correr mqtt
-```python3 mqtt.py```
+```
+python3 mqtt.py
+```
 10. Copiar el IMEI
 11. Conectar al hub el cable al internet
 12. Ir a jdvr.dwim.mx:15672 Revisar que este el imei dado de alta y si no crearlo y ponerle permisos
