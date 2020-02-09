@@ -2,7 +2,7 @@
 ### Troubleshooting
 
 
-1. Conectar al hub la raspberry pi y la camara . 
+1. Conectar al hub la raspberry pi y la camara antena GSM y GPS . 
 2. Desconectar del hub el cable que viene del internet
 3. Prender el equipo y poner el cronometro a 40 segundos
 4. Dar 
