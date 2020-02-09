@@ -61,7 +61,7 @@ ls /dev/cd*
 
 Si no aparece el dispositivo cambiar el cable USB y Reiniciar la raspberry
 29. Dar ping de nuevo a yahoo.com.mx si funciona ir al paso 6
-30. Si no da ping Remplazar la SIM por otra.
+30. Si no da ping Remplazar la SIM por otra.Sacar foto de sombrero con sim y mandarla a Cristal
 31. Reiniciar la raspberry. o reiniciar la maquina con el siguiente comando
 ```
 sudo supervisorctl restart all
