@@ -34,6 +34,22 @@ source venv/bin/activate
 22. Probar el boton de panico
 23. Entregar a Cristal
 
-
-24.  Dar
-```ls /dev/cd*```
+24. Checar que el led de Power este prendido. Si no cambiar el cable USB. 
+25. Checar que prenda el led NET si no prende cambiar el puente del sombrero PWR y GND
+26.  Dar
+```
+ls /dev/cd*
+```
+27. Si no aparece el dispositivo cambiar el cable USB
+28. Si se soluciono lo anterior. Reiniciar la raspberry
+29. Dar ping de nuevo a yahoo.com.mx si funciona ir al paso 6
+30. Remplazar la SIM por otra.
+31. Reiniciar la raspberry. o reiniciar la maquina con el siguiente comando
+```
+sudo supervisorctl restart all
+```
+32. Esperar 40 segundos y revisar si hay ping
+```
+ping yahoo.com.mx
+```
+33. Si da ping ir al paso 6 de caso contrario ir al paso 30
